@@ -1,0 +1,6 @@
+Name: Akinyemi Araoluwa
+Matric Number: 23CG034032
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model persistence method used: Pickle
+Live URL of the hosted application: [Link from Render/PythonAnywhere]
+GitHub repository link: https://github.com/arakinyemi/wine-cultivar-prediction

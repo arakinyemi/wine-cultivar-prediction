@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Cultivar Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1></h1>Wine Cultivar Predictor</h1>
+        
+        <form action="/" method="POST">
+            <div class="form-group">
+                <label for="alcohol">Alcohol Content</label>
+                <input type="number" step="0.01" id="alcohol" name="alcohol" placeholder="e.g., 13.2" required>
+            </div>
+
+            <div class="form-group">
+                <label for="flavanoids">Flavanoids</label>
+                <input type="number" step="0.01" id="flavanoids" name="flavanoids" placeholder="e.g., 2.05" required>
+            </div>
+
+            <div class="form-group">
+                <label for="color_intensity">Color Intensity</label>
+                <input type="number" step="0.01" id="color_intensity" name="color_intensity" placeholder="e.g., 4.5" required>
+            </div>
+
+            <div class="form-group">
+                <label for="hue">Hue</label>
+                <input type="number" step="0.01" id="hue" name="hue" placeholder="e.g., 1.05" required>
+            </div>
+
+            <div class="form-group">
+                <label for="proline">Proline</label>
+                <input type="number" step="0.1" id="proline" name="proline" placeholder="e.g., 850" required>
+            </div>
+
+            <div class="form-group">
+                <label for="magnesium">Magnesium</label>
+                <input type="number" step="0.1" id="magnesium" name="magnesium" placeholder="e.g., 100" required>
+            </div>
+
+            <button type="submit">Predict Cultivar</button>
+        </form>
+
+        {% if prediction_text %}
+        <div class="{% if 'Error' in prediction_text %}error{% else %}result{% endif %}">
+            {{ prediction_text }}
+        </div>
+        {% endif %}
+
+        <div class="footer">
+            <p>Developed for CSC334 Project</p>
+        </div>
+    </div>
+</body>
+</html>
